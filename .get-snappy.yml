@@ -1,0 +1,4 @@
+test_command: "npm run test:e2e"
+browsers:
+  - "chrome"
+local_dist_dir: "dist"
